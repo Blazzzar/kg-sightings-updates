@@ -4,17 +4,22 @@
 	"homepage": "https://github.com/Blazzzar/kg-sightings",
 	"channels": {
 		"beta": {
-			"version": "0.1.0-beta.11",
+			"version": "0.1.0-beta.12",
 			"requires": "5.5",
 			"tested": "6.8",
 			"requires_php": "7.4",
-			"download_url": "https://blazzzar.github.io/kg-sightings-updates/zips/kg-sightings-v0.1.0-beta.11.zip",
+			"download_url": "https://blazzzar.github.io/kg-sightings-updates/zips/kg-sightings-v0.1.0-beta.12.zip",
 			"sections": {
-				"changelog": "<h4>0.1.0-beta.11</h4><p>Each pin on the view-only map shows its town and state, for example \"Chicago, IL\", in the list and on the pin card.</p>"
+				"changelog": "<h4>0.1.0-beta.12</h4><p>Ghost pins float gently above a soft shadow. Each ghost is at its own point in the loop and moves at a slightly different speed.</p>"
 			}
 		}
 	},
 	"releases": [
+		{
+			"version": "0.1.0-beta.12",
+			"released": "2026-11-23",
+			"download_url": "https://blazzzar.github.io/kg-sightings-updates/zips/kg-sightings-v0.1.0-beta.12.zip"
+		},
 		{
 			"version": "0.1.0-beta.11",
 			"released": "2026-11-20",
@@ -34,11 +39,6 @@
 			"version": "0.1.0-beta.8",
 			"released": "2026-11-19",
 			"download_url": "https://blazzzar.github.io/kg-sightings-updates/zips/kg-sightings-v0.1.0-beta.8.zip"
-		},
-		{
-			"version": "0.1.0-beta.7",
-			"released": "2026-11-16",
-			"download_url": "https://blazzzar.github.io/kg-sightings-updates/zips/kg-sightings-v0.1.0-beta.7.zip"
 		}
 	]
 }
