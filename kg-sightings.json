@@ -4,17 +4,22 @@
 	"homepage": "https://github.com/Blazzzar/kg-sightings",
 	"channels": {
 		"beta": {
-			"version": "0.2.0-beta.3",
+			"version": "0.2.0-beta.4",
 			"requires": "5.5",
 			"tested": "6.8",
 			"requires_php": "8.1",
-			"download_url": "https://blazzzar.github.io/kg-sightings-updates/zips/kg-sightings-v0.2.0-beta.3.zip",
+			"download_url": "https://blazzzar.github.io/kg-sightings-updates/zips/kg-sightings-v0.2.0-beta.4.zip",
 			"sections": {
-				"changelog": "<h4>0.2.0-beta.3</h4><p>A switch per piece type for the pins on the map, and the rest of the map's settings on the settings page.</p>"
+				"changelog": "<h4>0.2.0-beta.4</h4><p>A person's visits can be left out of the analytics.</p>"
 			}
 		}
 	},
 	"releases": [
+		{
+			"version": "0.2.0-beta.4",
+			"released": "2026-12-08",
+			"download_url": "https://blazzzar.github.io/kg-sightings-updates/zips/kg-sightings-v0.2.0-beta.4.zip"
+		},
 		{
 			"version": "0.2.0-beta.3",
 			"released": "2026-12-08",
@@ -34,11 +39,6 @@
 			"version": "0.1.0-beta.18",
 			"released": "2026-12-05",
 			"download_url": "https://blazzzar.github.io/kg-sightings-updates/zips/kg-sightings-v0.1.0-beta.18.zip"
-		},
-		{
-			"version": "0.1.0-beta.17",
-			"released": "2026-11-30",
-			"download_url": "https://blazzzar.github.io/kg-sightings-updates/zips/kg-sightings-v0.1.0-beta.17.zip"
 		}
 	]
 }
